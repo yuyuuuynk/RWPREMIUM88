@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mobile Legend Gold Panel</title>
+
+<!-- Font Hacker -->
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: black;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: gold;
+}
+
+h1 {
+    margin-top: 30px;
+    font-size: 28px;
+    text-shadow: 0 0 15px gold, 0 0 25px orange;
+}
+
+.container {
+    margin-top: 40px;
+}
+
+.toggle-btn {
+    width: 80%;
+    max-width: 300px;
+    margin: 15px auto;
+    padding: 15px;
+    border-radius: 15px;
+    border: 2px solid gold;
+    background: linear-gradient(45deg, #111, #222);
+    color: gold;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 10px gold;
+}
+
+.toggle-btn.active {
+    background: gold;
+    color: black;
+    box-shadow: 0 0 20px gold, 0 0 40px orange;
+}
+
+.hacker {
+    margin-top: 30px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 18px;
+    color: #00ff00;
+    text-shadow: 0 0 5px #00ff00, 0 0 15px #00ff00, 0 0 30px #00ff00;
+    letter-spacing: 2px;
+}
+
+footer {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #aaa;
+}
+</style>
+</head>
+
+<body>
+
+<h1>لوحة التحكم - Mobile Legend</h1>
+
+<div class="container">
+
+<button class="toggle-btn" onclick="toggle(this)">خصم سهل</button>
+<button class="toggle-btn" onclick="toggle(this)">الفريق البطل</button>
+<button class="toggle-btn" onclick="toggle(this)">قوة خارقة</button>
+<button class="toggle-btn" onclick="toggle(this)">هجوم سريع</button>
+<button class="toggle-btn" onclick="toggle(this)">دفاع ذهبي</button>
+
+</div>
+
+<div class="hacker">
+RW BY BANGREXX
+</div>
+
+<footer>
+ML Gold Edition ✨
+</footer>
+
+<script>
+function toggle(button) {
+    button.classList.toggle("active");
+
+    if(button.classList.contains("active")){
+        button.innerText = button.innerText + " - ON";
+    } else {
+        button.innerText = button.innerText.replace(" - ON", "");
+    }
+}
+</script>
+
+</body>
+</html>
